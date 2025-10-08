@@ -2,7 +2,7 @@
 
 # *[File Found]: Kaitlyn.md* 👾
 
-I'm Kaitlyn, a tech enthusiast and [Research Assistant Support at Elizabeth Consulting International Inc.](https://www.ec-intl.com) hailing from the beautiful island of St. Lucia 🇱🇨.
+I'm Kaitlyn, a tech enthusiast and [Research Project Support Assistant at Elizabeth Consulting International Inc.](https://www.ec-intl.com) hailing from the beautiful island of St. Lucia 🇱🇨.
 
 My passion lies at the intersection of technology and research. At [Elizabeth Consulting International Inc.](https://www.ec-intl.com), I support our team by leveraging technology to streamline processes and assist with data-driven projects. I'm always excited to learn new skills that can help turn complex information into clear, actionable insights.
 
