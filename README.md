@@ -28,8 +28,8 @@ Here are some ideas to get people creating their GitHub repositories started:-->
   
 <br>
 
-✨ **Fun fact:**
-- I am tall
+✨ **Fun facts:**
+- I am tall and I'm a good swimmer
 
 <br>
 
