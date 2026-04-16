@@ -2,39 +2,26 @@
 
 # *[File Found]: Kaitlyn.md* 👾
 
-I'm Kaitlyn, a tech enthusiast and Research Project Support Assistant at Elizabeth Consulting International Inc. hailing from the beautiful island of St. Lucia 🇱🇨.
+I'm Kaitlyn, a tech enthusiast and **Research Project Assistant Support** at **[Elizabeth Consulting International Inc.](https://www.ec-intl.com)** hailing from the beautiful island of **St. Lucia** 🇱🇨
 
-My passion lies at the intersection of technology and research. At [Elizabeth Consulting International Inc.](https://www.ec-intl.com), I support our team by leveraging technology to streamline processes and assist with data-driven projects. I'm always excited to learn new skills that can help turn complex information into clear, actionable insights.
+My passion lies at the intersection of technology and research. I contribute across projects connected to both **[ec-intl](https://github.com/ec-intl)** and **[CliMA](https://github.com/CliMA)**, where I support work involving **research, technology, and communication** through documentation, notebooks, and day-to-day GitHub collaboration. I'm always excited to build new skills that help turn complex information into clear, actionable insights.
 
-<!--
-**Kaitlyn-Alphonse/Kaitlyn-Alphonse** is a _unique_ respository because its 'README.md' (this file) appears on your GitHub profile.
+### 👩🏽‍💻 What I do
+- Support research and technical projects through structured collaboration
+- Use **Python**, **Julia**, **VSCode**, and **GitHub** as part of my daily work
+- Contribute to notebooks, documentation, and project improvements
+- Support teams through repository updates and collaborative workflows
 
-Here are some ideas to get people creating their GitHub repositories started:-->
+### 🚀 What I'm currently focused on
+- Strengthening my confidence in **Python**, **Julia**, and **Bash**
+- Building experience through real project contributions
+- Growing my understanding of collaborative development workflows
 
-<br>
+### ✨ A little more about me
+- I like learning by doing
+- I enjoy traveling
 
-👩🏽‍💻 **I'm Currently Working On**:
-- Programming languages
-- Version Control
-- Shell Scripting
+### 📫 Connect with me
+I’m using this profile as a space to document my growth, share my work, and continue learning.
 
-<br>
-
-📝 **I'm Currently Learning:**
-- Bash
-- GitHub
-- Julia
-- Python
-- Docker
-  
-<br>
-
-✨ **Fun facts:**
-- I am tall and I'm a good swimmer
-
-<br>
-
-📫 **Let's Connect:**
-
-I'm always open to connecting with new people.  Don't hesitate to reach out if you want to collaborate on a project, share ideas, or just say hello!
-- Email : [kalphonse@ec-intl.com](mailto:kalphonse@ec-intl.com)
+- **Email:** [kalphonse@ec-intl.com](mailto:kalphonse@ec-intl.com)
