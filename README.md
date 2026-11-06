@@ -25,6 +25,7 @@ I enjoy learning by doing and building practical skills that help turn complex t
 * Julia
 * HTML/CSS
 * Bash
+* Docker
 * Git and GitHub
 * VS Code
 
